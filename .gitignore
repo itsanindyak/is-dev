@@ -1,0 +1,33 @@
+# build output
+dist/
+dist-ssr/
+
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment Variables
+.env
+.env.production
+.env.development
+.env.local
+
+# Astro / Framework specific
+.astro/
+.vercel/
+.netlify/
+
+# Editor directories and files
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/
